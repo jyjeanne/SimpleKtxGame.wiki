@@ -8,7 +8,3 @@ Ce tutoriel n'explique pas les bases de LibGDX ou de Kotlin. Je partirai du prin
 
 Si vous êtes intéressé, veuillez consulter la table des matières. Elle est triée de haut en bas pour vous guider pas à pas.
 
-
-Traduit avec www.DeepL.com/Translator (version gratuite)
-
-
