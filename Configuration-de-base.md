@@ -1,4 +1,4 @@
-Vous semblez vouloir apprendre quelque chose de nouveau chaque jour.
+Vous semblez vouloir apprendre quelque chose de nouveau aujourd'hui.
 
 Comme pour tout autre jeu, nous devons commencer par mettre en place notre environnement de développement.
 
